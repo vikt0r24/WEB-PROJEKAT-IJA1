@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookovanje</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header> 
+        <a href="index.html" class="logo">Bookovanje</a>
+        <label for="menu-toggle" class="hamburger">☰</label>
+        <input type="checkbox" id="menu-toggle">
+        <nav>
+            <a href="index.html">Pocetna</a>
+            <a href="destinacije.html">Destinacije</a>
+            <a href="kontakt.html">Kontakt</a>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <h1>Izaberi svoju destinaciju</h1>
+            <p>Destinacije tvojih snova na jednom mestu.</p>
+            <a href="destinacije.html" class="btn">Istrazi</a>
+        </section>
+        <section class="search">
+            <form action="destinacije.html">
+                <div class="field">
+                    <label for="destinacija">Destinacija</label>
+                    <input type="text" id="destinacija" name="destinacija" placeholder="Gde si se zaputio">            
+                </div>
+                <div class="field">
+                    <label for="dolazak">Vreme dolaska</label>
+                    <input type="date" id="dolazak" name="dolazak">
+                </div>
+
+                <div class="field">
+                    <label for="odlazak">Vreme odlaska</label>
+                    <input type="date" id="odlazak" name="odlazak">
+                </div>
+
+                <div class="field">
+                    <label for="gosti">Broj putnika</label>
+                    <input type="number" id="gosti" name="gosti" min="1" max="6">
+                </div>
+
+                <button type="submit" class="btn">Pretrazi</button>
+            </form>
+            </section>
+        <section class="destinations">
+                <h2>Popularne destinacije</h2>
+                <div class="cards">
+                    <article class="card">
+                        <img src="slike/bali.webp" alt="Bali">
+                        <h3>Bali</h3>
+                        <p>Bali je poznat po hramovima i idealan je za opustajuci letnji odmor.</p>
+                        <p class="price">vec od 850e</p>
+                        <a href="destinacije.html" class="btn">Dodatne informacije</a>
+                    </article>
+                    <article class="card">
+                        <img src="slike/bahamas.webp" alt="Bahami">
+                        <h3>Bahami</h3>
+                        <p>Bahami su poznati po tirkiznom moru i pescanim plazama, cesto ruzicastog peska!</p>
+                        <p class="price">vec od 950e</p>
+                        <a href="destinacije.html" class="btn">Dodatne informacije</a>
+                    </article>
+                    <article class="card">
+                        <img src="slike/tajland.jpg" alt="Tajland">
+                        <h3>Tajland</h3>
+                        <p>Tajland je poznat po svojim hramovima, plazama i ulicnoj hrani.</p>
+                        <p class="price">vec od 750e</p>
+                        <a href="destinacije.html" class="btn">Dodatne informacije</a>
+                    </article>
+                </div>
+            </section>
+    </main>
+    <footer>
+        <div class="footer-brend">
+            <h3>Bookovanje</h3>
+            <p>Prijatelj svakog putovanja.</p>
+        </div>
+        <ul class="footer-links">
+            <li><a href="index.html">Pocetna</a></li>
+            <li><a href="destinacije.html">Destinacije</a></li>
+            <li><a href="kontakt.html">Kontaktiraj nas</a></li>
+        </ul>
+        <address>
+            <p>pitanja@bookovanje.rs</p>
+            <p>+381 21 444 555</p>
+        </address>
+    </footer>
+</body>
+</html>
